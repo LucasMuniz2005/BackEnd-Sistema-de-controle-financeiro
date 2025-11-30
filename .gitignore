@@ -1,0 +1,26 @@
+# Maven
+target/
+.mvn/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Compiled
+*.class
+
+# Logs
+*.log
+
+# Package Files
+*.jar
+*.war
+
+# Application
+application.yml
+application.properties
+
+# OS
+.DS_Store
+Thumbs.db 
